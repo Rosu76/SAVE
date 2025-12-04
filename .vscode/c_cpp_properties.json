@@ -1,0 +1,20 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "cStandard": "c17",
+            "cppStandard": "C++20",
+            "intelliSenseMode": "windows-msyc-x64",
+            "compilerPath": "C:/msys64(1)/ucrt64/bin/gcc.exe"
+        }
+    ],
+    "version": 4
+}
